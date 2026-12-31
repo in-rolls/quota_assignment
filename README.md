@@ -249,3 +249,7 @@ qualifications, including papers that already report assignment errors.
 See the generated [coverage and next-test report](docs/assignment_claims.md).
 Historical UP rules and one damaged order remain unverified; source access and
 version limitations are recorded rather than silently filled in.
+
+## UP reservation sensitivity
+
+[Check UP reservation rotation against printed seat categories](audits/up_returns/README.md)
