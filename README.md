@@ -250,6 +250,8 @@ See the generated [coverage and next-test report](docs/assignment_claims.md).
 Historical UP rules and one damaged order remain unverified; source access and
 version limitations are recorded rather than silently filled in.
 
-## UP reservation sensitivity
+## Sensitivity to Uttar Pradesh reservation records
 
-[Check UP reservation rotation against printed seat categories](audits/up_returns/README.md)
+Across blocks, the spread in the 2005–10 reservation gap falls from 16.26 to 16.22 percentage points when we use every linked seat category.
+
+[Compare the original coding, five verified corrections and all linked returns](audits/up_returns/README.md).

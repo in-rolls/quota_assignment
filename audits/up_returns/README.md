@@ -1,4 +1,4 @@
-# Check UP reservation rotation against printed seat categories
+# Rotation across blocks
 
 Across blocks, the standard deviation of the 2005–10 reservation gap changes from 16.26 to 16.28 percentage points with five corrections and to 16.22 with all readable links.
 
@@ -22,7 +22,7 @@ It checks the [comparison](comparison.csv) against the aggregate tables
 for the [original](results/base), [five checked](results/five) and
 [broader](results/all) runs using base R.
 
-The [shared replay](https://github.com/in-rolls/quota_spending_review/tree/2acfc526f05a3773f1fb4e3d8c758fdc008554aa/audits/up_returns) records the source versions, input requirements
+The [shared replay](https://github.com/in-rolls/quota_spending_review/tree/a7f9967ee130747893183c0874ebee2f6b23eb20/audits/up_returns) records the source versions, input requirements
 and commands for rebuilding the estimates from the study snapshots.
 
 The spread gives equal weight to each block with both groups present and divides the sum of squared deviations by the number of those blocks, as in the published benchmark.
